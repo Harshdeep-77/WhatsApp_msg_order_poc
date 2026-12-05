@@ -2,7 +2,7 @@
 
 Customers place orders by chatting with the ** WhatsApp number**. The factory team sees every order on a simple web page, decides which orders to accept based on stock, and marks them done when production is finished. The customer is told about every step on WhatsApp.
 
-## What it does (in plain words)
+## What it does (in plain words) h
 
 1. **A customer sends "Hi"** on WhatsApp.
 2. The bot shows a product list: HYD Rack, Gear Shift Rail, Gear Shift Shaft, Inner Shaft.

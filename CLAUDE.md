@@ -1,7 +1,7 @@
 #  WhatsApp Order System
 
 ## What this project is
-A WhatsApp chatbot for **Onassis Auto Limited**. Customers message the company's WhatsApp number, pick a product, enter a quantity, and confirm. The order is saved, and when production is finished the customer is notified on WhatsApp. It is being shown to customers as a demo, so message wording and looks matter.
+A WhatsApp chatbot for ** Auto Limited**. Customers message the company's WhatsApp number, pick a product, enter a quantity, and confirm. The order is saved, and when production is finished the customer is notified on WhatsApp. It is being shown to customers as a demo, so message wording and looks matter.
 
 ## Tech stack
 - Node.js (18+, uses global `fetch`) + Express (only dependency)
